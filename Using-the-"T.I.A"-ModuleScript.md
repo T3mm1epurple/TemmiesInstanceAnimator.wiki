@@ -18,6 +18,7 @@ local Animation = TemmiesInstanceAnimator:Load(script.Parent.TemmieTweens.test)
 ```lua
 Animation:Play()
 Animation:Pause()
+Animation:Unpause()
 Animation:Cancel()
 ```
 
